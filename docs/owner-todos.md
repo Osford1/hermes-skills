@@ -1,6 +1,6 @@
 # Owner TODOs
 
-Open decisions and assets that need Chen Bin's input before this repo is finished. Each line says
+Open decisions and assets that need Teo Yu Dong's input before this repo is finished. Each line says
 what is needed, why, and where it lands.
 
 - **Screenshots.** No images exist and none were fabricated. Three shots are needed — a verification
